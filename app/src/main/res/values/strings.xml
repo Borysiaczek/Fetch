@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Fetch</string>
+    <string name="channel_download_progress_name">Postęp pobierania</string>
+    <string name="channel_download_progress_desc">Pokazuje aktualny postęp pobierania plików wideo i audio.</string>
+    <string name="channel_download_result_name">Status pobierania</string>
+    <string name="channel_download_result_desc">Informuje o zakończeniu lub błędzie pobierania pliku.</string>
+</resources>
